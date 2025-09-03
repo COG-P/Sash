@@ -1,0 +1,127 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1, h2 {
+  margin-top: 30px;
+  color: #333;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: lightblue;
+  padding: 10px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+.nav-links a {
+  text-decoration: none;
+  color: black;
+}
+
+
+.three-columns {
+  display: flex;
+  gap: 10px;
+}
+.col {
+  flex: 1;
+  background: lightgray;
+  padding: 20px;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .three-columns {
+    flex-direction: column;
+  }
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+}
+.card {
+  background: pink;
+  padding: 20px;
+  width: 100px;
+  text-align: center;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+.login-form {
+  background: #f2f2f2;
+  padding: 20px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form input, .login-form button {
+  padding: 8px;
+}
+
+.flex-grow-example {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  background: lightgreen;
+  padding: 20px;
+  flex: 1;
+  text-align: center;
+}
+
+.big {
+  flex: 2;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.product {
+  flex: 1 1 calc(25% - 10px);
+  background: lightyellow;
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .product {
+    flex: 1 1 100%;
+  }
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  background: #ddd;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;}
+}

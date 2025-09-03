@@ -1,0 +1,79 @@
+/* Basic page styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding-bottom: 70px; 
+}
+
+/* Sticky nav bar */
+.navbar {
+  position: sticky;   
+  top: 0;
+  background: #333;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Card styling */
+.card {
+  background: white;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Profile picture + badge */
+.profile-pic {
+  position: relative; 
+  display: inline-block;
+}
+
+.profile-pic img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.badge {
+  position: absolute; 
+  top: 0;
+  right: 0;
+  background: red;
+  color: white;
+  font-size: 14px;
+  padding: 5px 8px;
+  border-radius: 50%;
+}
+
+/* Fixed button at bottom */
+.contact-btn {
+  position: fixed; 
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* About section */
+.about {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 10px;
+}
